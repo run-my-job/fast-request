@@ -1,17 +1,9 @@
 name: Compress Images
-on:
-  push:
-    branches:
-      - master
-    paths:
-      - "**.jpg"
-      - "**.jpeg"
-      - "**.png"
-      - "**.gif"
+on: push
 jobs:
   build:
     name: calibreapp/image-actions
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
